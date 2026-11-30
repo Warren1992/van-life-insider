@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Can Your Van’s Power Station Last a Workday? Try This Test | Van Life Insider</title>
+<meta name="description" content="Measure a real workday and see how much battery you use before you buy a bigger power station.">
+<link rel="canonical" href="https://vanlifeinsider.com/van-power-station-workday-test.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Can Your Van’s Power Station Last a Workday? Try This Test">
+<meta property="og:description" content="Measure a real workday and see how much battery you use before you buy a bigger power station.">
+<meta property="og:url" content="https://vanlifeinsider.com/van-power-station-workday-test.html">
+<meta property="og:image" content="https://vanlifeinsider.com/images/van-power-station-workday-test.webp">
+<meta property="og:image:alt" content="Illustrative workday energy budget: laptop 160 Wh, hotspot 40 Wh, fan 36 Wh and light 10 Wh, totaling 246 Wh.">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  color:#050505;
+  background:white;
+}
+
+header{
+  height:95px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 60px;
+  border-bottom:1px solid #eee;
+  background:white;
+}
+
+.logo{
+  font-size:32px;
+  font-weight:900;
+  text-decoration:none;
+  color:black;
+  letter-spacing:1px;
+}
+
+.logo span{
+  color:#137c36;
+}
+
+nav a{
+  margin:0 18px;
+  color:black;
+  text-decoration:none;
+  font-weight:800;
+  font-size:18px;
+}
+
+.subscribe{
+  background:#050505;
+  color:white;
+  padding:18px 32px;
+  border-radius:5px;
+  text-decoration:none;
+  font-weight:800;
+  font-size:18px;
+}
+
+.article{
+  max-width:720px;
+  margin:60px auto;
+  line-height:1.6;
+  padding:0 20px;
+}
+
+.article h1{
+  font-size:42px;
+  line-height:1.05;
+  margin-bottom:10px;
+}
+
+.article h2{
+  margin-top:45px;
+  font-size:32px;
+}
+
+.article p,
+.article li{
+  font-size:22px;
+}
+
+.category{
+  color:#137c36;
+  font-weight:900;
+  font-size:14px;
+  letter-spacing:1px;
+}
+
+.hero{
+  width:100%;
+  height:auto;
+  margin:30px 0 5px;
+  border-radius:4px;
+}
+
+.caption{
+  font-size:12px !important;
+  color:#777;
+}
+
+.newsletter-box{
+  background:#137c36;
+  color:white;
+  padding:30px;
+  margin-top:50px;
+  border-radius:6px;
+}
+
+ .newsletter-box{
+  background:#137c36;
+  color:white;
+  padding:30px;
+  margin-top:50px;
+  border-radius:6px;
+}
+
+.newsletter-box .formkit-form{
+  display:flex;
+  gap:12px;
+  margin-top:25px;
+  align-items:center;
+}
+
+.newsletter-box .formkit-field{
+  flex:1;
+}
+
+.newsletter-box .formkit-input{
+  width:100%;
+  padding:18px;
+  border:none;
+  border-radius:5px;
+  font-size:18px;
+  box-sizing:border-box;
+}
+
+.newsletter-box .formkit-submit{
+  background:#050505;
+  color:white;
+  border:none;
+  padding:18px 30px;
+  border-radius:5px;
+  font-size:18px;
+  font-weight:800;
+  cursor:pointer;
+  white-space:nowrap;
+}
+
+@media (max-width:700px){
+
+  .newsletter-box .formkit-form{
+    flex-direction:column;
+  }
+
+  .newsletter-box .formkit-submit{
+    width:100%;
+  }
+
+} 
+
+.site-footer{
+  background:#d8e8ff;
+  padding:55px 60px 45px;
+  color:#050505;
+  margin-top:80px;
+}
+
+.footer-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:30px;
+}
+
+.footer-logo{
+  font-size:42px;
+  font-weight:900;
+  text-decoration:none;
+  color:black;
+  letter-spacing:1px;
+}
+
+.footer-logo span{
+  color:#137c36;
+}
+
+.footer-nav{
+  display:flex;
+  flex-wrap:wrap;
+}
+
+.footer-nav a{
+  color:black;
+  text-decoration:none;
+  font-size:20px;
+  font-weight:800;
+  padding:0 14px;
+  border-right:1px solid black;
+}
+
+.footer-nav a:last-child{
+  border-right:none;
+}
+
+.site-footer hr{
+  border:none;
+  border-top:1px solid #6f7f91;
+  margin:55px 0;
+}
+
+.footer-bottom{
+  display:grid;
+  grid-template-columns:1.1fr 1.2fr 1.2fr 1fr;
+  gap:45px;
+}
+
+.footer-bottom > div{
+  border-right:1px solid #6f7f91;
+  padding-right:35px;
+}
+
+.footer-bottom > div:last-child{
+  border-right:none;
+}
+
+.footer-bottom h3{
+  font-size:24px;
+  margin:0 0 24px;
+  font-weight:900;
+}
+
+.footer-bottom a{
+  display:block;
+  color:black;
+  text-decoration:none;
+  font-size:18px;
+  font-weight:800;
+  margin:0 0 18px;
+}
+
+.footer-bottom p{
+  font-size:18px;
+  margin:0 0 16px;
+}
+
+.socials{
+  font-size:36px !important;
+  font-weight:900;
+  letter-spacing:12px;
+}
+
+@media (max-width:900px){
+
+  header{
+    padding:25px;
+    height:auto;
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .site-footer{
+    padding:40px 25px;
+  }
+
+  .footer-top{
+    flex-direction:column;
+  }
+
+  .footer-bottom{
+    grid-template-columns:1fr;
+  }
+
+  .footer-bottom > div{
+    border-right:none;
+    border-bottom:1px solid #6f7f91;
+    padding-bottom:25px;
+  }
+
+}
+
+.cost-scroll{overflow-x:auto;margin:1.2em 0}
+.trip-cost{width:100%;border-collapse:collapse;color:#222;line-height:1.35;font-size:clamp(.82rem,2.4vw,.98rem)}
+.trip-cost caption{text-align:left;font-weight:bold;margin-bottom:.45rem}
+.trip-cost th,.trip-cost td{padding:.55rem .35rem;border-bottom:1px solid #d2d8cd;text-align:left}
+.trip-cost th[scope="row"]{width:33%}
+.trip-cost td{white-space:nowrap}
+.trip-cost thead,.trip-cost tr:last-child{background:#f1f5ec}
+</style>
+
+
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/vli-app-180.png" sizes="180x180">
+<meta name="theme-color" content="#103a28">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Van Life Insider">
+<script src="/pwa-install.js" defer></script>
+<link rel="stylesheet" href="site-header.css">
+</head>
+<body>
+
+<header class="vli-header">
+  <div class="vli-header-inner">
+    <a class="vli-brand" href="index.html">
+      <span class="vli-brand-mark" aria-hidden="true">🚐</span>
+      <span>VAN LIFE <span class="vli-brand-accent">INSIDER</span></span>
+    </a>
+    <a class="vli-subscribe" href="index.html#subscribe">Subscribe</a>
+    <nav class="vli-nav" aria-label="Main navigation">
+      <a href="news.html">News</a>
+      <a href="gear.html" aria-current="page">Gear</a>
+      <a href="builds.html">Builds</a>
+      <a href="camping.html">Camping</a>
+      <a href="money.html">Money</a>
+    </nav>
+  </div>
+</header>
+
+<article class="article">
+
+<p class="category">GEAR</p>
+<h1>Can Your Van’s Power Station Last a Workday? Try This Test</h1>
+<p>The laptop is still going at 3 p.m. The hotspot is the thing you forgot about. Before you size a van battery around the biggest number on a charger, find out how much energy a normal workday actually uses.</p>
+<img class="hero" src="images/van-power-station-workday-test.webp" alt="Illustrative workday energy budget: laptop 160 Wh, hotspot 40 Wh, fan 36 Wh and light 10 Wh, totaling 246 Wh." decoding="async" width="1200" height="675" fetchpriority="high">
+<p class="caption">Illustration: Van Life Insider. Figures are hypothetical.</p>
+<h2>Make a list of what stays on</h2>
+<p>Write down the laptop, hotspot, lights, fan or anything else you expect to plug in. Include the things that stay on through lunch. Start at the laptop’s usual charge level and use your regular screen brightness. If you already have a power station, start with enough battery to finish the session and write down its starting percentage.</p>
+<h2>Measure a real session</h2>
+<p>If you already have a plug-in energy meter, use its watt-hour or kilowatt-hour reading for compatible AC devices under normal use. Follow the meter and power station manuals, and use a meter rated for the intended outlet and load. A reading of 0.16 kWh is 160 Wh. A meter that shows cumulative energy can capture the difference between a laptop sitting idle and a laptop on calls. If your station shows only battery percentage, record the start, lunch and finish percentages with external charging disconnected for the test. That gives you a rough result for this station under those conditions. Power readings on a charger label can help check compatibility, while a whole-session reading tells you more about energy use. <a href="https://www.energy.gov/cmei/femp/measuring-standby-power">How DOE measures variable power</a></p>
+<h2>Add watt-hours across devices</h2>
+<p>Here’s an example for one workday. The watt figures are hypothetical averages over the stated hours.</p>
+<div class="cost-scroll"><table class="trip-cost"><caption>Example workday loads, not test readings</caption><thead><tr><th scope="col">Device</th><th scope="col">Average draw</th><th scope="col">Time</th><th scope="col">Energy</th></tr></thead><tbody><tr><th scope="row">Laptop</th><td>40 W</td><td>4 h</td><td>160 Wh</td></tr><tr><th scope="row">Hotspot</th><td>8 W</td><td>5 h</td><td>40 Wh</td></tr><tr><th scope="row">Fan</th><td>12 W</td><td>3 h</td><td>36 Wh</td></tr><tr><th scope="row">Light</th><td>5 W</td><td>2 h</td><td>10 Wh</td></tr><tr><th scope="row"><strong>Total</strong></th><td></td><td></td><td><strong>246 Wh</strong></td></tr></tbody></table></div>
+<p>The total is the example’s demand at the devices or their measured inputs. If your meter reports cumulative watt-hours, use that reading directly rather than multiplying by hours again. Match that demand to usable capacity through the outlets you plan to use. Allow room for conversion losses, idle draw and a longer day. Check each outlet’s power rating and the station’s combined limit for devices that run at the same time.</p>
+<h2>Check what happens over lunch</h2>
+<p>If the hotspot is the only thing running, confirm that its outlet stays on and you can reconnect afterward. Some stations can turn outputs off under light loads. The behavior depends on the model, outlet and settings. If you use USB-C, check that the charger, cable and device support the power you need. <a href="https://id.jackery.com/content/dam/jackery/id/user-guide/pps/Jackery%20Explorer%202000%20Pro%20Portable%20Power%20Station%20User%20Manual.pdf">Example low-load behavior from a model manual</a></p>
+<h2>Keep a workday log</h2>
+<p>Copy this into a note: “Start ___%; lunch ___%; finish ___%; recharge before tomorrow ___; hotspot outlet stayed on Y/N; longest call or fan run ___.” For example, 94% to 58% is a drop of 36 percentage points, not a calibrated watt-hour reading. With a personal 20% planning reserve, not a universal battery limit, 38 points remain in that example. Another 36-point day leaves little cushion, so plan a recharge rather than assuming the next day will match.</p>
+<h2>End with two numbers</h2>
+<p>Write down how much energy the day used and how much energy you can realistically replace before the next workday. If you used 246 Wh at your devices, your recharge plan needs to replace the energy the station used to deliver it. Check a second day with more calls or a longer fan run if that represents a common trip. Keep the test note with your camping list. You can use it again when you swap a laptop or change where you park.</p>
+<p>If your test shows you need more capacity, see <a href="best-portable-power-stations-van-life-2026.html">what to compare in a van power station</a>. If the battery lasts but the hotspot goes offline, check outlet behavior before replacing the station.</p>
+<p>Want more practical gear tests and no-buy van setup ideas? <a href="index.html#subscribe">Subscribe to the Van Life Insider newsletter</a>.</p>
+
+<div class="newsletter-box">
+
+<h2 style="margin-top:0;">
+Get smarter about van life in 5 minutes.
+</h2>
+
+<p>
+Join Van Life Insider for free weekly updates on van builds, camping, gear, and nomad money.
+</p>
+
+<script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
+
+<form action="https://app.kit.com/forms/9472736/subscriptions"
+      class="seva-form formkit-form"
+      method="post"
+      data-sv-form="9472736"
+      data-uid="c792efb2d0"
+      data-format="inline"
+      data-version="5"
+      data-options='{"settings":{"powered_by":{"show":false}}}'>
+
+<div class="formkit-field">
+<input
+class="formkit-input"
+name="email_address"
+placeholder="Enter your email address"
+required
+type="email">
+</div>
+
+<button type="submit" class="formkit-submit">
+Subscribe Free
+</button>
+
+</form>
+
+</div>
+</article>
+
+<footer class="site-footer">
+
+  <div class="footer-top">
+
+    <a class="footer-logo" href="index.html">
+      🚐 VAN LIFE <span>INSIDER</span>
+    </a>
+
+    <div class="footer-nav">
+      <a href="news.html">News</a>
+      <a href="gear.html">Gear</a>
+      <a href="builds.html">Builds</a>
+      <a href="camping.html">Camping</a>
+      <a href="money.html">Money</a>
+      <a href="index.html#subscribe">Newsletter</a>
+    </div>
+
+  </div>
+
+  <hr>
+
+  <div class="footer-bottom">
+
+    <div>
+      <h3>🚐 VAN LIFE INSIDER</h3>
+      <a href="#">About Van Life Insider</a>
+      <a href="#">Advertise with us</a>
+      <a href="#">Shop</a>
+      <a href="#">FAQ</a>
+    </div>
+
+    <div>
+      <h3>Topics</h3>
+      <a href="gear.html">Gear</a>
+      <a href="builds.html">Builds</a>
+      <a href="camping.html">Camping</a>
+      <a href="money.html">Nomad Money</a>
+    </div>
+
+    <div>
+      <h3>Follow</h3>
+      <p class="socials">𝕏 in f ♪ <a href="https://www.youtube.com/@VanLifeInsiderTV" aria-label="Van Life Insider on YouTube" title="Van Life Insider on YouTube" style="display:inline-block;margin:0;color:inherit;font:inherit;line-height:1.3;text-decoration:underline;text-underline-offset:.12em">▶</a> ◎</p>
+      <p>Useful van life news, gear, builds, camping, and money tips.</p>
+    </div>
+
+    <div>
+      <p>© 2026 <u>Van Life Insider</u></p>
+      <p>All Rights Reserved.</p>
+      <a href="#">Privacy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Cookie Preferences</a>
+    </div>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
