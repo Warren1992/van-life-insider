@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">The finished load</title>
+  <desc id="desc">Two example laundry receipts. A separate drive costs 13 dollars and 50 cents; laundry on an existing errand costs 9 dollars and 85 cents.</desc>
+  <defs>
+    <linearGradient id="ink" x2="0" y2="1"><stop stop-color="#143f39"/><stop offset="1" stop-color="#0b2b33"/></linearGradient>
+    <pattern id="tiles" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M0 80V0h80" fill="none" stroke="#e5b77d" stroke-opacity=".16" stroke-width="2"/></pattern>
+  </defs>
+  <path fill="url(#ink)" d="M0 0h1200v675H0z"/><path fill="url(#tiles)" d="M0 0h1200v675H0z"/>
+  <text x="73" y="88" fill="#ffd991" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="4">VAN LIFE INSIDER  /  MONEY</text>
+  <text x="67" y="163" fill="#f9f5e4" font-family="Arial,sans-serif" font-size="65" font-weight="800">Price the finished load</text>
+  <g fill="#f5f1e0">
+    <path d="M507 233h613v125l-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-18-14Z"/>
+    <path d="M507 414h613v125l-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-17-14-17 14-18-14Z"/>
+  </g>
+  <g font-family="Arial,sans-serif" fill="#193c39">
+    <text x="545" y="281" font-size="28" font-weight="700">Across town</text><text x="545" y="327" font-size="21">Separate laundry trip</text>
+    <text x="1086" y="318" text-anchor="end" font-size="60" font-weight="800">$13.50</text>
+    <text x="545" y="462" font-size="28" font-weight="700">On your route</text><text x="545" y="508" font-size="21">Same basket, existing errand</text>
+    <text x="1086" y="499" text-anchor="end" font-size="60" font-weight="800">$9.85</text>
+  </g>
+  <g transform="translate(118 225)">
+    <rect x="0" y="19" width="297" height="326" rx="24" fill="#eabb72" stroke="#071e25" stroke-width="11"/>
+    <path d="M7 100h283" stroke="#071e25" stroke-width="9"/>
+    <rect x="29" y="43" width="98" height="29" rx="4" fill="#f5ead4"/><circle cx="244" cy="58" r="15" fill="#284f4b"/>
+    <circle cx="148" cy="216" r="96" fill="#28716e" stroke="#153832" stroke-width="11"/><circle cx="148" cy="216" r="80" fill="#438c85"/>
+    <path d="M74 224c31-27 62-32 88-9s47 23 60 8c-4 40-34 72-74 72-42 0-68-33-74-71Z" fill="#a3d7c7"/>
+    <path d="M100 237c26-15 49-12 66 7 13 14 30 15 42 8" fill="none" stroke="#f5f1dd" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="119" cy="182" r="11" fill="#e4f6dc"/><circle cx="143" cy="161" r="7" fill="#e4f6dc"/>
+  </g>
+  <text x="507" y="607" fill="#f5d398" font-family="Arial,sans-serif" font-size="22">Illustrative example • Wash + dry + supplies + extra fuel</text>
+</svg>
