@@ -110,10 +110,11 @@ nav a {
 
 .card img {
   width: 100%;
-  height: 235px;
-  object-fit: cover;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
   border-radius: 5px;
-  background: #ddd;
+  background: rgba(128,128,128,.14);
 }
 
 .category {
@@ -305,10 +306,6 @@ nav a {
     gap: 45px;
   }
 
-  .card img {
-    height: 230px;
-  }
-
   .site-footer {
     padding: 40px 25px;
   }
@@ -404,7 +401,7 @@ nav a {
 
   <a href="van-power-station-workday-test.html" class="card-link">
     <article class="card">
-      <img src="images/van-power-station-workday-test.webp" alt="Illustrative workday energy budget: laptop 160 Wh, hotspot 40 Wh, fan 36 Wh and light 10 Wh, totaling 246 Wh." decoding="async">
+      <img src="images/van-power-workday-editorial.jpg" alt="A laptop and portable power station on a camper van desk." decoding="async" width="1200" height="800">
       <div class="category">Gear</div>
       <h2>Can Your Van’s Power Station Last a Workday? Try This Test</h2>
       <p>Measure a real workday and see how much battery you use before you buy a bigger power station.</p>
